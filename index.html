@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>To-Do List</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>CheckMark</h1>
+        </header>
+        <main>
+            <aside id="aside">
+                <section>
+                    <form id="search_form">
+                        <input type="text" id="search_text" name="search" placeholder="Enter...." />
+                        <button type="submit">🔍︎</button>
+                    </form>
+                    <button name="clr_search" id="clr_search_btn">Clear Search</button>
+                </section>
+                <section>
+                    <form id="filter_form">
+                        <h3>Filter</h3>
+                        <div>
+                            <p>Status :</p>
+                            <label>
+                                <input type="radio" name="status" value="Completed" />
+                                Completed
+                            </label>
+                            <label>
+                                <input type="radio" name="status" value="Remaining" />
+                                Remaining
+                            </label>
+                            <label>
+                                <input type="radio" name="status" value="All" checked />
+                                All
+                            </label>
+                        </div>
+                        <div>
+                            <p>Priority :</p>
+                            <label>
+                                <input type="radio" name="priority" value="Urgent" />
+                                Urgent
+                            </label>
+                            <label>
+                                <input type="radio" name="priority" value="Standard" />
+                                Standard
+                            </label>
+                            <label>
+                                <input type="radio" name="priority" value="Optional" />
+                                Optional
+                            </label>
+                            <label>
+                                <input type="radio" name="priority" value="All" checked />
+                                All
+                            </label>
+                        </div>
+                    </form>
+                </section>
+            </aside>
+            <form id="task_form" class="inp">
+                <div class="box_btn">
+                    <input
+                        type="text"
+                        id="input_task"
+                        name="task"
+                        placeholder="Enter Your Task..."
+                        autofocus
+                    />
+                    <button id="add_btn" type="submit">Add Task</button>
+                </div>
+                <textarea name="description" placeholder="Enter Task Description..."></textarea>
+                <div class="prty">
+                    <p>Priority :</p>
+                    <label>
+                        <input type="radio" name="prty" value="Optional" />
+                        Optional
+                    </label>
+                    <label>
+                        <input type="radio" name="prty" value="Standard" />
+                        Standard
+                    </label>
+                    <label>
+                        <input type="radio" name="prty" value="Urgent" />
+                        Urgent
+                    </label>
+                </div>
+            </form>
+            <section class="task_list"></section>
+        </main>
+        <footer>
+            <a target="_blank" href="https://www.linkedin.com/in/m-shaheer-asif-35bb27371?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+            <a target="_blank" href="https://github.com/Shaheer-FrostByte">GitHub</a>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
